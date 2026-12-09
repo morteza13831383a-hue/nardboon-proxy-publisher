@@ -24,7 +24,7 @@ SOURCE_CHANNELS = [
 
 TARGET_CHATS = [
     c.strip()
-    for c in os.environ.get("TARGET_CHATS", "@freevpnforirano").split(",")
+    for c in os.environ.get("TARGET_CHATS", "@freevpnforirano,@freeproxyiran1").split(",")
     if c.strip()
 ]
 BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()

@@ -2,7 +2,7 @@ name: Publish Proxies & Configs
 
 on:
   schedule:
-    - cron: '*/30 * * * *'
+    - cron: '*/5 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -23,7 +23,7 @@ jobs:
       - name: Run publisher
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TARGET_CHATS: '@freevpnforirano'
+          TARGET_CHATS: '@freevpnforirano,@freeproxyiran1'
           CHANNEL_TAG: '@freevpnforirano'
           SITE_URL: 'https://nardboon.com'
           MAX_PER_RUN: '5'
