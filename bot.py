@@ -167,6 +167,11 @@ def send_telegram(chat_id, text):
                 time.sleep(min(wait + 1, 30))
                 continue
             raise RuntimeError(f"HTTP {err.code}: {body}") from err
+        except (urllib.error.URLError, TimeoutError, ConnectionResetError) as err:
+            if attempt < 2:
+                time.sleep(2)
+                continue
+            raise RuntimeError(f"Network error: {err}") from err
 
 
 def load_state():
