@@ -21,7 +21,7 @@ LIMIT = int(os.environ.get('PROXY_LIMIT', '80'))
 
 HOST = re.compile(r'^[A-Za-z0-9.-]{3,253}$')
 SECRET = re.compile(r'^[A-Za-z0-9_=+/-]{16,400}$')
-LINK = re.compile(r'(?:tg://proxy|https?://t\.me/proxy)\?[^"'<>\s]+')
+LINK = re.compile(r'''(?:tg://proxy|https?://t\.me/proxy)\?[^"'<>\s]+''')
 
 
 def get(url, timeout=25):
