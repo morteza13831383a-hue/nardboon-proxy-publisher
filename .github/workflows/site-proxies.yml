@@ -2,7 +2,7 @@ name: Site Proxies (nardboon.com)
 
 on:
   schedule:
-    - cron: '17 */6 * * *'
+    - cron: '17 * * * *'
   workflow_dispatch:
 
 permissions:
