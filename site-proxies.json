@@ -1,286 +1,426 @@
 {
- "generated": 1798532648,
+ "generated": 1798617520,
  "channels": [
   "iRoProxy",
   "Myporoxy",
   "ProxyMTProto",
   "Cheetah_MTP"
  ],
- "count": 63,
+ "count": 69,
  "errors": {},
  "proxies": [
-  {
-   "server": "85.133.219.114",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ",
-   "time": 1798531200,
-   "channel": "ProxyMTProto"
-  },
-  {
-   "server": "strait-of-hormuz.ir.bcsadwtgd.info",
-   "port": 7443,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-   "time": 1798531051,
-   "channel": "Cheetah_MTP"
-  },
-  {
-   "server": "ariobarzanes.ir.igakwvwa.info",
-   "port": 7443,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-   "time": 1798531051,
-   "channel": "Cheetah_MTP"
-  },
-  {
-   "server": "pooriyaye-vali.ir.igakwvwa.info",
-   "port": 7443,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-   "time": 1798531051,
-   "channel": "Cheetah_MTP"
-  },
-  {
-   "server": "arash-kamangir.ir.igakwvwa.info",
-   "port": 7443,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-   "time": 1798531051,
-   "channel": "Cheetah_MTP"
-  },
   {
    "server": "nyakawai.shop",
    "port": 443,
    "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
-   "time": 1798529400,
+   "time": 1798615800,
    "channel": "ProxyMTProto"
   },
   {
-   "server": "95.217.15.118",
-   "port": 443,
-   "secret": "ddbb534a4866e44d0e7cbb1b1d9cf0165a7777772e636c6f7564666c6172652e636f6d",
-   "time": 1798528212,
+   "server": "85.133.219.116",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ",
+   "time": 1798614000,
    "channel": "ProxyMTProto"
-  },
-  {
-   "server": "62.60.184.159",
-   "port": 2096,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-   "time": 1798525984,
-   "channel": "iRoProxy"
-  },
-  {
-   "server": "62.60.184.148",
-   "port": 2053,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-   "time": 1798525984,
-   "channel": "iRoProxy"
-  },
-  {
-   "server": "62.60.184.157",
-   "port": 2053,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-   "time": 1798525984,
-   "channel": "iRoProxy"
-  },
-  {
-   "server": "62.60.184.145",
-   "port": 2053,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-   "time": 1798525984,
-   "channel": "iRoProxy"
-  },
-  {
-   "server": "62.60.184.137",
-   "port": 2096,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-   "time": 1798525984,
-   "channel": "iRoProxy"
-  },
-  {
-   "server": "62.60.184.60",
-   "port": 2083,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-   "time": 1798525984,
-   "channel": "iRoProxy"
-  },
-  {
-   "server": "host.banafsh.co.uk",
-   "port": 2083,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-   "time": 1798525984,
-   "channel": "iRoProxy"
-  },
-  {
-   "server": "62.60.184.230",
-   "port": 2096,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-   "time": 1798525984,
-   "channel": "iRoProxy"
-  },
-  {
-   "server": "62.60.184.120",
-   "port": 2053,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-   "time": 1798525984,
-   "channel": "iRoProxy"
-  },
-  {
-   "server": "62.60.184.90",
-   "port": 2096,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-   "time": 1798525984,
-   "channel": "iRoProxy"
-  },
-  {
-   "server": "87.248.144.92",
-   "port": 2053,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-   "time": 1798525984,
-   "channel": "iRoProxy"
-  },
-  {
-   "server": "87.248.144.40",
-   "port": 2096,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-   "time": 1798525984,
-   "channel": "iRoProxy"
-  },
-  {
-   "server": "62.60.184.100",
-   "port": 2053,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-   "time": 1798525984,
-   "channel": "iRoProxy"
-  },
-  {
-   "server": "62.60.184.116",
-   "port": 2096,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-   "time": 1798525984,
-   "channel": "iRoProxy"
-  },
-  {
-   "server": "87.248.144.81",
-   "port": 2083,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-   "time": 1798525984,
-   "channel": "iRoProxy"
-  },
-  {
-   "server": "62.60.184.200",
-   "port": 2096,
-   "secret": "79e344818749bd7ac519130220c25d09",
-   "time": 1798525984,
-   "channel": "iRoProxy"
-  },
-  {
-   "server": "87.248.144.188",
-   "port": 2096,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-   "time": 1798525984,
-   "channel": "iRoProxy"
-  },
-  {
-   "server": "87.248.144.191",
-   "port": 2096,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-   "time": 1798525984,
-   "channel": "iRoProxy"
-  },
-  {
-   "server": "62.60.184.63",
-   "port": 2053,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-   "time": 1798525984,
-   "channel": "iRoProxy"
-  },
-  {
-   "server": "62.60.184.70",
-   "port": 2096,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-   "time": 1798525984,
-   "channel": "iRoProxy"
-  },
-  {
-   "server": "62.60.184.220",
-   "port": 2096,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-   "time": 1798525984,
-   "channel": "iRoProxy"
-  },
-  {
-   "server": "62.60.184.65",
-   "port": 2053,
-   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-   "time": 1798525984,
-   "channel": "iRoProxy"
   },
   {
    "server": "freeconnect.lol",
    "port": 443,
    "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
-   "time": 1798525800,
+   "time": 1798612200,
    "channel": "ProxyMTProto"
   },
   {
-   "server": "62.60.223.40",
-   "port": 8080,
+   "server": "85.133.196.180",
+   "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ",
-   "time": 1798524936,
+   "time": 1798610747,
    "channel": "ProxyMTProto"
+  },
+  {
+   "server": "213.207.241.23",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+   "time": 1798610522,
+   "channel": "Cheetah_MTP"
   },
   {
    "server": "proxtstar.live",
    "port": 443,
    "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
-   "time": 1798522200,
+   "time": 1798608600,
+   "channel": "ProxyMTProto"
+  },
+  {
+   "server": "193.5.64.187",
+   "port": 443,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+   "time": 1798606800,
+   "channel": "ProxyMTProto"
+  },
+  {
+   "server": "116.203.46.55",
+   "port": 443,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+   "time": 1798606800,
    "channel": "ProxyMTProto"
   },
   {
    "server": "ultraproxy.shop",
    "port": 443,
    "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
-   "time": 1798518600,
+   "time": 1798605000,
    "channel": "ProxyMTProto"
   },
   {
-   "server": "top.fastprx.top",
-   "port": 443,
-   "secret": "ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275",
-   "time": 1798489680,
-   "channel": "ProxyMTProto"
-  },
-  {
-   "server": "62.60.223.30",
-   "port": 8080,
-   "secret": "EERighJJvXrFGRMCIMJdCQ",
-   "time": 1798488000,
+   "server": "k7.prxtg.top",
+   "port": 8443,
+   "secret": "eeeda93dfc1ee9042481314271b1b3f53f6b372e70727874672e746f70",
+   "time": 1798576080,
    "channel": "ProxyMTProto"
   },
   {
    "server": "85.133.196.65",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ",
-   "time": 1798488000,
+   "time": 1798574400,
    "channel": "ProxyMTProto"
   },
   {
-   "server": "gallery.harborkiln.com",
-   "port": 8443,
-   "secret": "eec2dfc4ef6b76197ee6b0cbe801a024f162617972696467652e76616c656e6361726f6173742e636f6d",
-   "time": 1798486200,
-   "channel": "ProxyMTProto"
-  },
-  {
-   "server": "cafe.orchardloaf.com",
-   "port": 8443,
-   "secret": "eec2dfc4ef6b76197ee6b0cbe801a024f16d69737472696467652e76616c656e6361726f6173742e636f6d",
-   "time": 1798486200,
-   "channel": "ProxyMTProto"
-  },
-  {
-   "server": "85.133.219.133",
+   "server": "62.60.223.125",
    "port": 8443,
    "secret": "EERighJJvXrFGRMCIMJdCQ",
-   "time": 1798484400,
+   "time": 1798574400,
    "channel": "ProxyMTProto"
+  },
+  {
+   "server": "62.60.184.159",
+   "port": 2096,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+   "time": 1798573826,
+   "channel": "iRoProxy"
+  },
+  {
+   "server": "62.60.184.148",
+   "port": 2053,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+   "time": 1798573826,
+   "channel": "iRoProxy"
+  },
+  {
+   "server": "62.60.184.157",
+   "port": 2053,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+   "time": 1798573826,
+   "channel": "iRoProxy"
+  },
+  {
+   "server": "62.60.184.145",
+   "port": 2053,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+   "time": 1798573826,
+   "channel": "iRoProxy"
+  },
+  {
+   "server": "62.60.184.137",
+   "port": 2096,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+   "time": 1798573826,
+   "channel": "iRoProxy"
+  },
+  {
+   "server": "62.60.184.60",
+   "port": 2083,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+   "time": 1798573826,
+   "channel": "iRoProxy"
+  },
+  {
+   "server": "host.banafsh.co.uk",
+   "port": 2083,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+   "time": 1798573826,
+   "channel": "iRoProxy"
+  },
+  {
+   "server": "62.60.184.230",
+   "port": 2096,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+   "time": 1798573826,
+   "channel": "iRoProxy"
+  },
+  {
+   "server": "62.60.184.120",
+   "port": 2053,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+   "time": 1798573826,
+   "channel": "iRoProxy"
+  },
+  {
+   "server": "62.60.184.90",
+   "port": 2096,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+   "time": 1798573826,
+   "channel": "iRoProxy"
+  },
+  {
+   "server": "87.248.144.92",
+   "port": 2053,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+   "time": 1798573826,
+   "channel": "iRoProxy"
+  },
+  {
+   "server": "87.248.144.40",
+   "port": 2096,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+   "time": 1798573826,
+   "channel": "iRoProxy"
+  },
+  {
+   "server": "62.60.184.100",
+   "port": 2053,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+   "time": 1798573826,
+   "channel": "iRoProxy"
+  },
+  {
+   "server": "62.60.184.116",
+   "port": 2096,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+   "time": 1798573826,
+   "channel": "iRoProxy"
+  },
+  {
+   "server": "87.248.144.81",
+   "port": 2083,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+   "time": 1798573826,
+   "channel": "iRoProxy"
+  },
+  {
+   "server": "62.60.184.200",
+   "port": 2096,
+   "secret": "79e344818749bd7ac519130220c25d09",
+   "time": 1798573826,
+   "channel": "iRoProxy"
+  },
+  {
+   "server": "87.248.144.188",
+   "port": 2096,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+   "time": 1798573826,
+   "channel": "iRoProxy"
+  },
+  {
+   "server": "87.248.144.191",
+   "port": 2096,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+   "time": 1798573826,
+   "channel": "iRoProxy"
+  },
+  {
+   "server": "62.60.184.63",
+   "port": 2053,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+   "time": 1798573826,
+   "channel": "iRoProxy"
+  },
+  {
+   "server": "62.60.184.70",
+   "port": 2096,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+   "time": 1798573826,
+   "channel": "iRoProxy"
+  },
+  {
+   "server": "62.60.184.220",
+   "port": 2096,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+   "time": 1798573826,
+   "channel": "iRoProxy"
+  },
+  {
+   "server": "62.60.184.65",
+   "port": 2053,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+   "time": 1798573826,
+   "channel": "iRoProxy"
+  },
+  {
+   "server": "top.fastprx.top",
+   "port": 443,
+   "secret": "ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275",
+   "time": 1798572600,
+   "channel": "ProxyMTProto"
+  },
+  {
+   "server": "85.133.219.115",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ",
+   "time": 1798570800,
+   "channel": "ProxyMTProto"
+  },
+  {
+   "server": "buns.lanternloaf.com",
+   "port": 8443,
+   "secret": "ee17749404d562f64136ba25c6f4163d796865617468706174682e646f726e61766f6c742e636f6d",
+   "time": 1798569000,
+   "channel": "ProxyMTProto"
+  },
+  {
+   "server": "harvest.quincebarn.com",
+   "port": 8443,
+   "secret": "ee17749404d562f64136ba25c6f4163d7972697665722e6b657374726f627974652e636f6d",
+   "time": 1798569000,
+   "channel": "ProxyMTProto"
+  },
+  {
+   "server": "85.133.196.130",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ",
+   "time": 1798567200,
+   "channel": "ProxyMTProto"
+  },
+  {
+   "server": "62.60.223.115",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ",
+   "time": 1798567200,
+   "channel": "ProxyMTProto"
+  },
+  {
+   "server": "menu.cedarbakes.com",
+   "port": 8443,
+   "secret": "ee711fb715d5bf0c1290b0b53a0e834d616f616b2e74617276656e6c6f6769632e636f6d",
+   "time": 1798565400,
+   "channel": "ProxyMTProto"
+  },
+  {
+   "server": "catalog.tamarwood.com",
+   "port": 8443,
+   "secret": "ee711fb715d5bf0c1290b0b53a0e834d61616c646572706174682e6272656e6b746563682e636f6d",
+   "time": 1798565400,
+   "channel": "ProxyMTProto"
+  },
+  {
+   "server": "185.19.40.108",
+   "port": 4455,
+   "secret": "dd104462821249bd7ac519130220c25d09",
+   "time": 1798563600,
+   "channel": "ProxyMTProto"
+  },
+  {
+   "server": "45.94.31.240",
+   "port": 443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ",
+   "time": 1798563600,
+   "channel": "ProxyMTProto"
+  },
+  {
+   "server": "45.94.31.200",
+   "port": 443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ",
+   "time": 1798563600,
+   "channel": "ProxyMTProto"
+  },
+  {
+   "server": "tables.tamarwood.com",
+   "port": 8443,
+   "secret": "ee0c935561cabb6ca6e9199d01ee182938616c646572706174682e6272656e6b746563682e636f6d",
+   "time": 1798561800,
+   "channel": "ProxyMTProto"
+  },
+  {
+   "server": "orders.cedarbakes.com",
+   "port": 8443,
+   "secret": "ee0c935561cabb6ca6e9199d01ee1829386f616b2e74617276656e6c6f6769632e636f6d",
+   "time": 1798561800,
+   "channel": "ProxyMTProto"
+  },
+  {
+   "server": "85.133.196.85",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ",
+   "time": 1798560000,
+   "channel": "ProxyMTProto"
+  },
+  {
+   "server": "62.60.223.80",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ",
+   "time": 1798560000,
+   "channel": "ProxyMTProto"
+  },
+  {
+   "server": "max.fastprx.top",
+   "port": 443,
+   "secret": "eecfa453767a4b15622b61914eced57051706574726f766963682e7275",
+   "time": 1798558200,
+   "channel": "ProxyMTProto"
+  },
+  {
+   "server": "62.60.223.30",
+   "port": 8080,
+   "secret": "EERighJJvXrFGRMCIMJdCQ",
+   "time": 1798556400,
+   "channel": "ProxyMTProto"
+  },
+  {
+   "server": "85.133.196.105",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ",
+   "time": 1798554600,
+   "channel": "ProxyMTProto"
+  },
+  {
+   "server": "62.60.223.105",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ",
+   "time": 1798554600,
+   "channel": "ProxyMTProto"
+  },
+  {
+   "server": "213.207.241.22",
+   "port": 8443,
+   "secret": "EERighJJvXrFGRMCIMJdCQ",
+   "time": 1798544126,
+   "channel": "Cheetah_MTP"
+  },
+  {
+   "server": "213.207.241.25",
+   "port": 7443,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+   "time": 1798535095,
+   "channel": "Cheetah_MTP"
+  },
+  {
+   "server": "strait-of-hormuz.ir.bcsadwtgd.info",
+   "port": 7443,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+   "time": 1798522621,
+   "channel": "Cheetah_MTP"
+  },
+  {
+   "server": "ariobarzanes.ir.igakwvwa.info",
+   "port": 7443,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+   "time": 1798522621,
+   "channel": "Cheetah_MTP"
+  },
+  {
+   "server": "pooriyaye-vali.ir.igakwvwa.info",
+   "port": 7443,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+   "time": 1798522621,
+   "channel": "Cheetah_MTP"
+  },
+  {
+   "server": "arash-kamangir.ir.igakwvwa.info",
+   "port": 7443,
+   "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+   "time": 1798522621,
+   "channel": "Cheetah_MTP"
   },
   {
    "server": "amper.road-digger.info",
@@ -297,109 +437,11 @@
    "channel": "Myporoxy"
   },
   {
-   "server": "catalog.tamarwood.com",
-   "port": 8443,
-   "secret": "ee57a44892b9e8b3f0b1d9b39fadc78ea9616c646572706174682e6272656e6b746563682e636f6d",
-   "time": 1798482600,
-   "channel": "ProxyMTProto"
-  },
-  {
-   "server": "menu.cedarbakes.com",
-   "port": 8443,
-   "secret": "ee57a44892b9e8b3f0b1d9b39fadc78ea96f616b2e74617276656e6c6f6769632e636f6d",
-   "time": 1798482600,
-   "channel": "ProxyMTProto"
-  },
-  {
-   "server": "85.133.196.85",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ",
-   "time": 1798480800,
-   "channel": "ProxyMTProto"
-  },
-  {
-   "server": "62.60.223.80",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMJdCQ",
-   "time": 1798480800,
-   "channel": "ProxyMTProto"
-  },
-  {
-   "server": "chak-chak.kemerovo.online",
-   "port": 443,
-   "secret": "ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65",
-   "time": 1798479000,
-   "channel": "ProxyMTProto"
-  },
-  {
-   "server": "novii-god.subaru-volga.com",
-   "port": 443,
-   "secret": "ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65",
-   "time": 1798479000,
-   "channel": "ProxyMTProto"
-  },
-  {
-   "server": "kitty.murka.fun",
-   "port": 443,
-   "secret": "eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65",
-   "time": 1798479000,
-   "channel": "ProxyMTProto"
-  },
-  {
    "server": "zhobin.road-digger.info",
    "port": 6600,
    "secret": "3YnjRIGHSb16wSEzAiDCXQk=",
    "time": 1798478099,
    "channel": "Myporoxy"
-  },
-  {
-   "server": "lanternloaf.com",
-   "port": 8443,
-   "secret": "ee2f3bfee1270930aaed547a3c863db2d56865617468706174682e646f726e61766f6c742e636f6d",
-   "time": 1798475400,
-   "channel": "ProxyMTProto"
-  },
-  {
-   "server": "quincebarn.com",
-   "port": 8443,
-   "secret": "ee2f3bfee1270930aaed547a3c863db2d572697665722e6b657374726f627974652e636f6d",
-   "time": 1798475400,
-   "channel": "ProxyMTProto"
-  },
-  {
-   "server": "web.my-miner.info",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMjdCQ",
-   "time": 1798473600,
-   "channel": "ProxyMTProto"
-  },
-  {
-   "server": "api.my-miner.info",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMjdCQ",
-   "time": 1798473600,
-   "channel": "ProxyMTProto"
-  },
-  {
-   "server": "harry-butter.my-miner.info",
-   "port": 8443,
-   "secret": "EERighJJvXrFGRMCIMjdCQ",
-   "time": 1798473600,
-   "channel": "ProxyMTProto"
-  },
-  {
-   "server": "max.fastprx.top",
-   "port": 443,
-   "secret": "eecfa453767a4b15622b61914eced57051706574726f766963682e7275",
-   "time": 1798471800,
-   "channel": "ProxyMTProto"
-  },
-  {
-   "server": "95.217.1.204",
-   "port": 443,
-   "secret": "ddbb534a4866e44d0e7cbb1b1d9cf0165a7777772e636c6f7564666c6172652e636f6d",
-   "time": 1798470000,
-   "channel": "ProxyMTProto"
   },
   {
    "server": "62.60.184.153",
